@@ -5,7 +5,7 @@
 🌐 **Página:** https://allteck-infra.github.io/eletroposto/
 
 ### 🇧🇷 Sobre
-Projeto de pontos de recarga para veículos elétricos no Rio de Janeiro, em fase de pré-lançamento. Condomínios, estacionamentos e empresas interessados em receber um ponto de recarga podem falar pelo Instagram: [mensagem direta](https://ig.me/m/diniz.elison).
+Projeto de pontos de recarga para veículos elétricos no Rio de Janeiro, em fase de pré-lançamento. Condomínios, estacionamentos e empresas interessados em receber um ponto de recarga podem falar com a equipe pelo [site do Allteck Group](https://allteck-infra.github.io/#contact).
 
 ### 🇺🇸 About
 Electric vehicle charging project in Rio de Janeiro, currently in pre-launch.
