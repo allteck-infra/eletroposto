@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'sha256-nrX5PJC6/fBevrsZUOynPoUx9GK4Tj9dMTDCk4VA944=' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-vbaU2afIbM3D1HBxOrRs58s2AxuOX2bXjNlzAHAMsFo='; style-src 'sha256-fpc1hT5XdHn4Vv1ys7tZY2S3xWN5vWJu01L9yQ9s23M=' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eletro-posto Rio</title>
@@ -61,6 +61,10 @@ footer .wrap{display:flex;gap:12px 28px;flex-wrap:wrap;justify-content:space-bet
 footer a{color:#fff}
 @media(max-width:860px){.grid3,.steps{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){.hero .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}.fig svg{max-height:300px}}
+/* luz do cursor */
+.cglow{position:fixed;inset:0;pointer-events:none;z-index:60;background:radial-gradient(440px circle at var(--gx,-999px) var(--gy,-999px),rgba(18,209,142,.09),transparent 62%);mix-blend-mode:normal;transition:opacity .6s;opacity:0}
+html.cg-on .cglow{opacity:1}
+@media (hover:none),(prefers-reduced-motion:reduce){.cglow{display:none}}
 </style>
 </head>
 <body>
@@ -138,5 +142,8 @@ footer a{color:#fff}
 <span>Site por <a href="https://allteck-infra.github.io/" target="_blank" rel="noopener noreferrer">Ellison Diniz | Allteck Infra</a></span>
   </div>
 </footer>
+<script>
+(()=>{if(matchMedia('(hover:none),(prefers-reduced-motion:reduce)').matches)return;const R=document.documentElement,g=document.createElement('div');g.className='cglow';g.setAttribute('aria-hidden','true');document.body.appendChild(g);let x=-999,y=-999,f=0;addEventListener('pointermove',e=>{x=e.clientX;y=e.clientY;R.classList.add('cg-on');if(!f)f=requestAnimationFrame(()=>{f=0;R.style.setProperty('--gx',x+'px');R.style.setProperty('--gy',y+'px')})},{passive:true});document.addEventListener('pointerleave',()=>R.classList.remove('cg-on'))})();
+</script>
 </body>
 </html>
